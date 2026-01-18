@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "first.createnuclearpower.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+  ],
+  "client": [
+    "create.RotationIndicatorParticleDataAccessor",
+    "create.RotationIndicatorParticleMixin",
+    "minecraft.BiomeColorsMixin",
+    "minecraft.ClientLevelMixin",
+    "minecraft.FogRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

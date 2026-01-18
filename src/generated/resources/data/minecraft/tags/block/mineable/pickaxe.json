@@ -1,0 +1,8 @@
+{
+  "values": [
+    "createnuclearpower:turbine",
+    "createnuclearpower:fission_unit",
+    "createnuclearpower:graphite",
+    "createnuclearpower:turbine_structure"
+  ]
+}

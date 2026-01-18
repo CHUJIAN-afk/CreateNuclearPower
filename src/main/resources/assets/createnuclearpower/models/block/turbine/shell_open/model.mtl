@@ -1,0 +1,4 @@
+# Made in Blockbench 5.0.6
+newmtl shell_open
+map_Kd #shell_open
+newmtl none

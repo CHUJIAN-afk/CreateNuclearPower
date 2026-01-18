@@ -1,0 +1,6 @@
+{
+  "parent": "createnuclearpower:block/turbine/shell/textures",
+  "loader": "neoforge:obj",
+  "flip_v": true,
+  "model": "createnuclearpower:models/block/turbine/shell/model.obj"
+}

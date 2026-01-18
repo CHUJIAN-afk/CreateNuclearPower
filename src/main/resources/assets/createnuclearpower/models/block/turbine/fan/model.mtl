@@ -1,0 +1,6 @@
+# Made in Blockbench 5.0.6
+
+newmtl fan
+map_Kd #fan
+
+newmtl none

@@ -1,0 +1,6 @@
+{
+  "parent": "createnuclearpower:block/turbine/fan/textures",
+  "loader": "neoforge:obj",
+  "flip_v": true,
+  "model": "createnuclearpower:models/block/turbine/fan/model.obj"
+}

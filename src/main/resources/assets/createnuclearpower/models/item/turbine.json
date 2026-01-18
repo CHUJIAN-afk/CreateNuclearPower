@@ -1,0 +1,18 @@
+{
+  "parent": "createnuclearpower:block/turbine/shell_open/textures",
+  "loader": "neoforge:obj",
+  "flip_v": true,
+  "model": "createnuclearpower:models/block/turbine/shell_open/model.obj",
+  "display": {
+    "gui": {
+      "rotation": [ 30, 210, 0 ],
+      "translation": [ 0, 2, 0],
+      "scale":[ 0.275, 0.275, 0.275 ]
+    },
+    "fixed": {
+      "rotation": [ 90, 0, 0 ],
+      "translation": [ 0, 0, 0],
+      "scale":[ 0.25, 0.25, 0.25 ]
+    }
+  }
+}
